@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bot Integrations - SUJITH CHEATS OFFICIAL</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--neon-cyan:#00f0ff;--neon-purple:#b400ff;--neon-pink:#ff00aa;--neon-green:#00ff88;--neon-red:#ff0044;--dark-bg:#0a0a0f;--dark-card:#12121a;--dark-surface:#1a1a2e;--dark-border:#2a2a4a;--text-primary:#e0e0ff;--text-muted:#8888aa;--sidebar-width:250px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:var(--dark-bg);color:var(--text-primary);min-height:100vh;display:flex}
+.sidebar{width:var(--sidebar-width);background:var(--dark-bg);border-right:1px solid var(--dark-border);display:flex;flex-direction:column;position:fixed;height:100vh}
+.sidebar-brand{padding:1.5rem;display:flex;align-items:center;gap:.75rem;cursor:pointer;border-bottom:1px solid var(--dark-border)}
+.sidebar-brand .icon{width:32px;height:32px;background:linear-gradient(135deg,var(--neon-cyan),var(--neon-purple));border-radius:6px}
+.sidebar-brand h1{font-size:1rem;font-weight:700;background:linear-gradient(135deg,var(--neon-cyan),var(--neon-purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sidebar-brand p{font-size:.6rem;font-weight:700;color:var(--neon-cyan);text-transform:uppercase;letter-spacing:2px}
+.nav-label{font-size:.75rem;color:var(--text-muted);text-transform:uppercase;padding:0 1.5rem;margin-top:1.5rem;margin-bottom:.5rem;font-weight:600;letter-spacing:1px}
+.sidebar-nav{flex-grow:1;display:flex;flex-direction:column;gap:.25rem;padding:0 .75rem;overflow-y:auto}
+.nav-item{padding:.5rem .75rem;color:var(--text-muted);border-radius:.375rem;font-size:.875rem;font-weight:500;display:flex;align-items:center;gap:.75rem;text-decoration:none;transition:all .3s}
+.nav-item:hover{color:var(--text-primary);background:var(--dark-surface)}
+.nav-item.active{color:var(--text-primary);border:1px solid var(--neon-cyan);background:rgba(0,240,255,0.05)}
+.main-content{flex-grow:1;margin-left:var(--sidebar-width);padding:2rem 3rem;overflow-y:auto}
+.page-title{font-size:1.5rem;font-weight:700;background:linear-gradient(135deg,var(--neon-cyan),var(--neon-pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.page-subtitle{font-size:.875rem;color:var(--text-muted)}
+.section-panel{background:var(--dark-card);border:1px solid var(--dark-border);border-radius:.5rem;padding:1.5rem;margin-bottom:1.5rem}
+.section-header{border-bottom:1px solid var(--dark-border);padding-bottom:1rem;margin-bottom:1.5rem}
+.section-header h3{font-size:1.125rem;font-weight:600}
+.form-group{margin-bottom:1rem}
+.form-group label{display:block;font-size:.875rem;margin-bottom:.35rem;color:var(--text-muted);font-weight:500}
+.form-group input,.form-group select{width:100%;padding:.6rem .875rem;background:var(--dark-bg);border:1px solid var(--dark-border);border-radius:.375rem;color:var(--text-primary);font-size:.875rem;outline:none}
+.form-group input:focus,.form-group select:focus{border-color:var(--neon-cyan)}
+.btn{background:linear-gradient(135deg,var(--neon-cyan),var(--neon-purple));color:white;padding:.6rem 1.25rem;border:none;border-radius:.375rem;font-weight:600;cursor:pointer;font-size:.875rem}
+.btn:hover{box-shadow:0 0 15px rgba(0,240,255,0.3);transform:translateY(-1px)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.msg-box{margin-top:1rem;padding:.75rem;border-radius:.375rem;display:none;font-size:.875rem}
+.msg-error{background:rgba(255,0,68,0.1);color:var(--neon-red);border:1px solid rgba(255,0,68,0.2)}
+.msg-success{background:rgba(0,255,136,0.1);color:var(--neon-green);border:1px solid rgba(0,255,136,0.2)}
+.webhook-box{border:1px dashed var(--neon-purple);background:rgba(180,0,255,0.05);padding:1rem;border-radius:.5rem;margin-top:1rem}
+.webhook-title{font-size:.8rem;font-weight:600;color:var(--neon-purple);text-transform:uppercase}
+.webhook-url{font-family:JetBrains Mono,monospace;font-size:.85rem;word-break:break-all}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+<div class="sidebar-brand" onclick="window.location.href='index.html'"><div class="icon"></div><div><h1>SUJITH CHEATS</h1><p>OFFICIAL</p></div></div>
+<div class="nav-label">Main</div>
+<nav class="sidebar-nav">
+<a class="nav-item" href="index.html"> Dashboard</a>
+<a class="nav-item" href="admin_resellers.html"> Resellers</a>
+<a class="nav-item active" href="javascript:void(0)"> Bots</a>
+</nav>
+</aside>
+<main class="main-content">
+<div class="page-header"><div><h2 class="page-title">Bot Integrations</h2><p class="page-subtitle">Telegram &amp; Discord bot configurations</p></div></div>
+<div class="section-panel" style="border-left:2px solid #0088cc;">
+<div class="form-group"><label>Select Application</label>
+<select id="app-select"><option value="">-- Loading --</option></select>
+</div></div>
+<div id="settings-area" style="display:none;">
+<div class="section-panel" style="border-left:2px solid #0088cc;">
+<div class="section-header"><h3>Telegram Bot</h3></div>
+<div class="form-group"><label>Bot Token</label><input type="password" id="telegram-token" placeholder="Bot Token"></div>
+<div class="form-group"><label>Chat ID</label><input type="text" id="telegram-chat" placeholder="Chat ID"></div>
+<button class="btn" onclick="saveTelegram()">Save Telegram Config</button>
+</div>
+<div class="section-panel" style="border-left:2px solid #7289da;">
+<div class="section-header"><h3>Discord Bot</h3></div>
+<div class="form-group"><label>Bot Token</label><input type="password" id="discord-token" placeholder="Bot Token"></div>
+<div class="form-group"><label>Channel ID</label><input type="text" id="discord-channel" placeholder="Channel ID"></div>
+<div class="form-group"><label>Guild ID</label><input type="text" id="discord-guild" placeholder="Guild ID"></div>
+<button class="btn" onclick="saveDiscord()">Save Discord Config</button>
+</div>
+</div>
+<div class="section-panel">
+<div class="section-header"><h3>Webhook Status</h3></div>
+<div class="webhook-box">
+<div class="webhook-title">License Notification Webhook</div>
+<div class="webhook-url">Configure Telegram or Discord above.</div>
+</div>
+</div>
+<div id="msg-box" class="msg-box"></div>
+</main>
+
+<script>
+function loadApps(){var s=document.getElementById("app-select");s.innerHTML='<option value="">-- Select --</option>';fetch("api/apps.php").then(function(r){return r.json()}).then(function(d){if(d.success&&d.apps){d.apps.forEach(function(a){var o=document.createElement("option");o.value=a.id;o.textContent=a.name;s.appendChild(o)})}}).catch(function(){s.innerHTML='<option value="">-- Error --</option>'})}
+document.getElementById("app-select").addEventListener("change",function(){document.getElementById("settings-area").style.display=this.value?"block":"none"})
+function saveTelegram(){var b=event.target,m=document.getElementById("msg-box");b.disabled=true;m.style.display="none";fetch("api/bot_settings.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({app_id:document.getElementById("app-select").value,type:"telegram",token:document.getElementById("telegram-token").value,chat_id:document.getElementById("telegram-chat").value})}).then(function(r){return r.json()}).then(function(d){m.className="msg-box "+(d.success?"msg-success":"msg-error");m.textContent=d.message||(d.success?"Saved":"Failed");m.style.display="block";b.disabled=false}).catch(function(){m.className="msg-box msg-error";m.textContent="Connection error";m.style.display="block";b.disabled=false})}
+function saveDiscord(){var b=event.target,m=document.getElementById("msg-box");b.disabled=true;m.style.display="none";fetch("api/bot_settings.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({app_id:document.getElementById("app-select").value,type:"discord",token:document.getElementById("discord-token").value,channe
